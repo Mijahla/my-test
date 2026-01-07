@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Cloudflare Test Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Welcome to My Cloudflare Test Site</h1>
+        <p>This website is protected by Cloudflare!</p>
+        
+        <div class="sections">
+            <div class="card">
+                <h2>Static Content</h2>
+                <p>This text is served from my server.</p>
+                <img src="logo.png" alt="Test Logo" width="100">
+            </div>
+            
+            <div class="card">
+                <h2>Dynamic Content</h2>
+                <p id="timestamp">Loading time...</p>
+                <button onclick="updateTime()">Get Server Time</button>
+            </div>
+        </div>
+        
+        <div class="info">
+            <h3>Cloudflare Features Tested:</h3>
+            <ul>
+                <li> DNS Management</li>
+                <li> Reverse Proxy</li>
+                <li> CDN Caching</li>
+                <li> SSL Certificate</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
